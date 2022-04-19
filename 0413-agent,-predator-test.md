@@ -10,7 +10,7 @@ predator 4
  - reward : eat agent +1
 
 아래는 1시간정도 훈련시킨 결과 영상.
-https://user-images.githubusercontent.com/76916371/163122755-6c924b27-15d4-46a8-a538-0a7a0dc7f91a.mp4
+![영상](https://user-images.githubusercontent.com/76916371/163122755-6c924b27-15d4-46a8-a538-0a7a0dc7f91a.mp4)
 
 초록색 : agent
 빨간색 : predator
